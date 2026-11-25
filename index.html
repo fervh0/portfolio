@@ -19,7 +19,7 @@
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
         <label
           for="menu-knop"
-          class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus- visible:outline-2 sm:hidden hover:border-gray-400"
+          class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 sm:hidden hover:border-gray-400"
         >
           <span class="sr-only">Menu</span>
           <svg
@@ -42,7 +42,7 @@
           class="hidden w-full peer-checked:block sm:block sm:w-auto"
         >
           <ul
-            class="flex flex-col sm:flex-row gap-6 font-semibold font-inter text-sm items-center"
+            class="flex flex-col sm:flex-row gap-3 font-semibold font-inter text-sm items-center"
           >
             <li
               class="rounded-xl bg-neutral-700 text-white hover:bg-neutral-300 hover:text-black"
@@ -101,10 +101,13 @@
       </div>
       <main>
         <section id="about" class="grid gap-8">
-          <div class="grid grid-cols-3 items-center gap-3 md:gap-6">
-            <div class="col-span-2">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-3 items-center gap-3 sm:gap-6"
+          >
+            <div class="sm:col-span-2">
               <h1 class="py-4 text-4xl font-bold font-futura text-neutral-700">
-                Mijn achtergrond en ambitie
+                Student systeem- en netwerkbeheer met interesse in
+                cyberonderzoek.
               </h1>
 
               <p class="py-4 font-inter">
@@ -113,11 +116,11 @@
                 achtergrond wil ik later aan de slag als cyberonderzoeker bij de
                 politie. Eerst wil ik inspecteur worden en enkele jaren ervaring
                 opdoen op straat, om daarna met mijn IT-diploma de interne
-                politieopleiding tot cyberonderzoeker te volgen en zo mijn
-                steentje bij te dragen in de strijd tegen cybercriminaliteit.
+                politieopleiding tot cyberonderzoeker te volgen en zo bij te
+                dragen aan de bestrijding van cybercriminaliteit.
               </p>
             </div>
-            <div class="w-full max-w-40 justify-self-center">
+            <div class="w-full max-w-64 sm:max-w-40 justify-self-center">
               <img
                 src="assets/images/personalfoto.png"
                 width="1536"
@@ -127,10 +130,12 @@
               />
             </div>
           </div>
-          <div class="grid grid-cols-3 items-center gap-3 md:gap-6">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-3 items-center gap-3 sm:gap-6"
+          >
             <div class="col-span-2">
-              <h2 class="pt-4 font-futura text-xl font-bold text-neutral-00">
-                Mijn hobbies
+              <h2 class="pt-4 font-futura text-xl font-bold text-neutral-700">
+                Mijn hobby's
               </h2>
               <p class="py-4 font-inter">
                 Naast mijn studies werk ik als barman in restaurant Le Petit
@@ -140,7 +145,7 @@
                 fitness en thaibox af en liep onlangs mijn eerste marathon.
               </p>
             </div>
-            <div class="w-full max-w-40 justify-self-center">
+            <div class="w-full max-w-64 sm:max-w-40 justify-self-center">
               <img
                 src="assets/images/marathonfoto.JPG"
                 width="2666"
@@ -150,52 +155,92 @@
               />
             </div>
           </div>
-          <div class="grid gap-2">
-            <h2 class="text-lg font-futura underline text-neutral-700">
-              Enkele skillsets:
+          <div class="grid gap-2 mt-4">
+            <h2 class="mb-2 font-futura text-xl font-bold text-neutral-700">
+              Technische vaardigheden
             </h2>
-            <ul class="flex flex-wrap w-full md:w-2/3 gap-2 pb-4">
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
+            <div class="mb-2">
+              <h3
+                class="mb-2 font-inter text-sm font-semibold text-neutral-700 border-t border-neutral-200 pt-4"
               >
-                Python
-              </li>
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
+                Systeem- en netwerkbeheer
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Netwerkbeheer
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Cisco Packet Tracer
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Virtualisatie met VMware
+                </li>
+              </ul>
+            </div>
+            <div class="mb-2">
+              <h3
+                class="mb-2 font-inter text-sm font-semibold text-neutral-700"
               >
-                MySQL
-              </li>
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
+                Programmeren, web en databanken
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Python
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  HTML
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Tailwind CSS
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  MySQL
+                </li>
+              </ul>
+            </div>
+            <div class="mb-2 border-b border-neutral-200 pb-4">
+              <h3
+                class="mb-2 font-inter text-sm font-semibold text-neutral-700"
               >
-                HTML
-              </li>
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
-              >
-                TailwindCSS
-              </li>
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
-              >
-                Networking
-              </li>
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
-              >
-                Blender
-              </li>
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
-              >
-                Adobe Substance Painter
-              </li>
-              <li
-                class="py-1 px-4 bg-neutral-700 text-white font-light text-sm font-inter rounded-2xl"
-              >
-                Adobe Photoshop
-              </li>
-            </ul>
+                3D, beeld en video
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Blender
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Adobe Substance 3D Painter
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Adobe Photoshop
+                </li>
+                <li
+                  class="py-1 px-4 bg-neutral-700 text-white font-medium text-sm font-inter rounded-2xl shadow-md shadow-black/25"
+                >
+                  Video bewerking (basis)
+                </li>
+              </ul>
+            </div>
           </div>
         </section>
       </main>
