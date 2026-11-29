@@ -10,6 +10,7 @@
     />
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/submenu.js"></script>
   </head>
   <body>
     <div class="max-w-6xl mx-auto px-4">
@@ -29,6 +30,7 @@
             stroke-width="1.5"
             stroke="currentColor"
             class="size-6"
+            aria-hidden="true"
           >
             <path
               stroke-linecap="round"
@@ -75,12 +77,26 @@
                 >About me</a
               >
             </li>
-            <li class="rounded-xl hover:bg-neutral-700 hover:text-white">
+            <li
+              class="group relative rounded-xl hover:bg-neutral-700 hover:text-white"
+            >
               <a
                 href="portfolio.html"
                 class="block py-2 px-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                 >Portfolio</a
               >
+              <ul
+                class="absolute left-0 top-full z-10 hidden min-w-56 group-hover:block group-focus-within:block bg-white rounded-lg p-2 text-neutral-700"
+              >
+                <li>
+                  <a
+                    href="project-webwiz.html"
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md"
+                  >
+                    WebWiz
+                  </a>
+                </li>
+              </ul>
             </li>
             <li class="rounded-xl hover:bg-neutral-700 hover:text-white">
               <a

@@ -18,8 +18,9 @@ Webtech Portfolio Vragenlijst
 		- Indeling oke? (Overzichtelijk? Niet te druk?)
 		- SVG's in de aside titels Ja of Nee?
 
-	- Toon een project.html
-		- Algemene feedback vragen	
+	- Toon een webwiz project
+		- Algemene feedback pagina-layout
+		- <main> is opgedeeld in <nav> & <section>. Nodig? Juist?
 		- Navigatie arrows vorig/volgend project
 			- Hoe werkend maken? We werken hier niet met projectIDs, eventueel javascript schrijven, de index van je huidige pagina ophalen uit projecten.json en dan zo index+1 en index-1 voor die navigatie? Check met lector.
 		
