@@ -1,0 +1,25 @@
+Webtech Portfolio Vragenlijst
+
+- Sitemap.xml? -> Labo 9 verwijst naar Labo 7 hiervoor maar hier heb ik dat gemist buiten een korte vermelding. Check en vraag na of je hier iets vergeten bent.
+
+- Vraag mening over website
+	- Toon mobile view:
+		- Nav knoppen links zetten of centreren?
+		- Nav knoppen breder maken?
+	
+	- Nav items hernoemen? (Momenteel in het engels)
+	
+	- Toon index.html
+		- Indeling oke?
+		- Feedback?
+		- Suggesties voor de aside?
+
+	- Toon portfolio.html
+		- Indeling oke? (Overzichtelijk? Niet te druk?)
+		- SVG's in de aside titels Ja of Nee?
+
+	- Toon een project.html
+		- Algemene feedback vragen	
+		- Navigatie arrows vorig/volgend project
+			- Hoe werkend maken? We werken hier niet met projectIDs, eventueel javascript schrijven, de index van je huidige pagina ophalen uit projecten.json en dan zo index+1 en index-1 voor die navigatie? Check met lector.
+		

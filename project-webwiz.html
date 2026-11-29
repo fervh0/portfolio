@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Project - Ferre Van Hees</title>
+    <title>WebWiz - Ferre Van Hees</title>
     <meta
       name="description"
       content="De portfolio website van Ferre Van Hees, bekijk mijn project en het resultaat."
@@ -42,7 +42,7 @@
           class="hidden w-full peer-checked:block sm:block sm:w-auto"
         >
           <ul
-            class="flex flex-col sm:flex-row gap-3 font-semibold font-inter text-sm"
+            class="flex flex-col sm:flex-row gap-3 font-semibold font-inter text-sm items-center"
           >
             <li class="rounded-xl hover:bg-neutral-700 hover:text-white">
               <a
@@ -84,7 +84,7 @@
                   <path d="M22 13a18.15 18.15 0 0 1-20 0" />
                   <rect width="20" height="14" x="2" y="6" rx="2" />
                 </svg>
-                Projects
+                Portfolio
               </a>
             </li>
             <li class="rounded-xl hover:bg-neutral-700 hover:text-white">
@@ -97,11 +97,11 @@
           </ul>
         </nav>
       </header>
-      <div class="md:grid grid-cols-3">
-        <main class="col-span-2">
+      <div class="lg:grid lg:grid-cols-3 lg:gap-8">
+        <main class="lg:col-span-2">
           <nav>
             <a
-              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:font-medium underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
               href="portfolio.html"
               ><svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -118,20 +118,30 @@
                   d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
                 />
               </svg>
-              All projects</a
+              Terug naar portfolio</a
             >
           </nav>
           <section>
             <h1 class="py-4 text-4xl font-bold font-futura text-neutral-700">
-              Project Title
+              WebWiz Project
             </h1>
             <p class="font-inter text-lg leading-relaxed text-neutral-700">
-              Project introductie
+              Voor een schoolproject simuleerde ik de kantoorverhuizing van
+              WebWiz, een groeiend IT-bedrijf. Ik ontwierp zelfstandig het
+              netwerk voor de nieuwe kantoorvloer, van de aansluiting op elke
+              werkplek tot de inrichting van de serverracks.
             </p>
-            <div class="flex gap-4 py-2 mb-4">
+            <img
+              src="assets/images/WebWizProject.png"
+              width="1672"
+              height="941"
+              alt="Donkere kantoormaquette met oranje netwerkkabels die van de werkplekken naar een open serverrack lopen. Links staat de naam WebWiz."
+              class="mt-6 h-auto w-full rounded-lg"
+            />
+            <div class="flex gap-3 mt-2">
               <a
                 class="flex gap-2 py-2 items-center px-4 bg-neutral-700 text-white font-inter font-semibold text-sm rounded-lg hover:bg-stone-300 hover:underline hover:text-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                href="project.html"
+                href="project-webwiz.html"
               >
                 <svg
                   role="img"
@@ -151,7 +161,7 @@
               </a>
               <a
                 class="flex gap-2 py-2 items-center px-4 bg-neutral-700 text-white font-inter font-semibold text-sm rounded-lg hover:bg-stone-300 hover:underline hover:text-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                href="project.html"
+                href="project-webwiz.html"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -175,42 +185,50 @@
                 Live Website
               </a>
             </div>
-            <h2 class="py-4 text-2xl font-bold font-futura text-neutral-700">
-              Subtitle
+            <h2
+              class="mt-6 mb-2 text-2xl font-bold font-futura text-neutral-700"
+            >
+              1. De opdracht
             </h2>
             <p class="font-inter text-sm leading-relaxed text-neutral-700">
-              Some more project info goes here
+              Vóór de verhuizing moest vastliggen waar de toestellen en
+              wallmounts kwamen, hoe de kabels door het kantoor liepen en hoe
+              elke werkplek op de router werd aangesloten. WebWiz had ook een
+              volledige aankooplijst nodig, van switches en patchpanelen tot
+              werkhandschoenen en vijzen.
             </p>
-            <h2 class="py-4 text-2xl font-bold font-futura text-neutral-700">
-              Another Subtitle
+            <h2
+              class="mt-6 mb-2 text-2xl font-bold font-futura text-neutral-700"
+            >
+              2. Mijn aanpak
             </h2>
             <p class="font-inter text-sm leading-relaxed text-neutral-700">
-              Even more project info that is relevant to this subtitle and not
-              the last one.
+              Ik tekende de ruimtes, toestellen en kabelroutes in Cisco Packet
+              Tracer. In de netwerkruimte liet ik de vaste bekabeling uitkomen
+              op patchpanelen. Zo kon ik een werkplek later op een andere
+              switchpoort aansluiten door in het rack één patchkabel te
+              verplaatsen. Ik legde de verbindingen per werkplek vast in Excel
+              en werkte de rackindelingen en de aankooplijst uit in Word.
+            </p>
+            <h2
+              class="mt-6 mb-2 text-2xl font-bold font-futura text-neutral-700"
+            >
+              3. Het resultaat
+            </h2>
+            <p class="font-inter text-sm leading-relaxed text-neutral-700">
+              Ik leverde een installatiedossier op waarmee je voor elke werkplek
+              de verbinding kunt volgen via de wallmount, het patchpaneel en de
+              switch tot aan de router. Bij de eindcontrole vergeleek ik de
+              aansluitingen op het vloerplan met het patchplan. Ook ging ik na
+              of de netwerkapparatuur op het plan overeenkwam met de
+              rackindelingen en de aankooplijst.
             </p>
           </section>
           <section>
-            <figure>
-              <img src="" width="" height="" alt="" class="" />
-              <figcaption>Figcaption komt hier</figcaption>
-            </figure>
-            <div>
-              <h2 class="py-4 text-2xl font-bold font-futura text-neutral-700">
-                Something relevant
-              </h2>
-              <p class="font-inter text-sm leading-relaxed text-neutral-700">
-                Short explanation
-              </p>
-              <h2 class="py-4 text-2xl font-bold font-futura text-neutral-700">
-                Most likely the project's outcome
-              </h2>
-              <p class="font-inter text-sm leading-relaxed text-neutral-700">
-                And the answer to that goes here
-              </p>
-            </div>
+            <div></div>
             <nav class="hidden md:flex justify-between w-1/2 mt-6">
               <a
-                class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:font-medium underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                 href="project.html"
                 ><svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -230,7 +248,7 @@
                 Previous</a
               >
               <a
-                class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:font-medium underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                 href="project.html"
                 >Next
                 <svg
@@ -253,33 +271,45 @@
           </section>
         </main>
         <aside>
-          <h2 class="py-4 text-xl font-bold font-futura text-neutral-700">
-            Skill name
+          <h2 class="mb-4 text-xl font-bold font-futura text-neutral-700">
+            Project in het kort
           </h2>
-          <p class="font-inter text-sm leading-relaxed text-neutral-700">
-            Description
-          </p>
-          <h2 class="py-4 text-xl font-bold font-futura text-neutral-700">
-            Skill name
-          </h2>
-          <p class="font-inter text-sm leading-relaxed text-neutral-700">
-            Description
-          </p>
-          <h2 class="py-4 text-xl font-bold font-futura text-neutral-700">
-            Skill name
-          </h2>
-          <p class="font-inter text-sm leading-relaxed text-neutral-700">
-            Description
-          </p>
-          <h2 class="py-4 text-xl font-bold font-futura text-neutral-700">
-            Skill name
-          </h2>
-          <p class="font-inter text-sm leading-relaxed text-neutral-700">
-            Description
-          </p>
+          <ul>
+            <li>
+              <h3 class="font-futura font-semibold text-neutral-700">
+                Mijn rol
+              </h3>
+              <p
+                class="mt-1 font-inter text-sm text-neutral-700 leading-relaxed"
+              >
+                Ik was verantwoordelijk voor het volledige netwerkontwerp en de
+                technische documentatie.
+              </p>
+            </li>
+            <li class="mt-4">
+              <h3 class="font-futura font-semibold text-neutral-700">
+                Gebruikte technieken
+              </h3>
+              <p
+                class="mt-1 font-inter text-sm text-neutral-700 leading-relaxed"
+              >
+                Cisco Packet Tracer voor het vloerplan, Excel voor het patchplan
+                en Word voor de rackindelingen en de aankooplijst.
+              </p>
+            </li>
+            <li class="mt-4">
+              <h3 class="font-futura font-semibold text-neutral-700">Duur</h3>
+              <p
+                class="mt-1 font-inter text-sm text-neutral-700 leading-relaxed"
+              >
+                2 weken
+              </p>
+            </li>
+          </ul>
+
           <nav class="flex md:hidden justify-between w-1/2 mt-6">
             <a
-              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:font-medium underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
               href="project.html"
               ><svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -299,7 +329,7 @@
               Previous</a
             >
             <a
-              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:font-medium underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
               href="project.html"
               >Next
               <svg

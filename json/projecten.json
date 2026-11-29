@@ -1,0 +1,46 @@
+{
+  "projecten": [
+    {
+      "titel": "WebWiz Project",
+      "samenvatting": "Simulatie van de verhuizing van een groeiend IT-bedrijf naar een nieuw kantoor.",
+      "afbeelding": "assets/images/WebWizProject.png",
+      "alt": "Donkere kantoormaquette met oranje netwerkkabels die van de werkplekken naar een open serverrack lopen. Links staat de naam WebWiz.",
+      "link": "project-webwiz.html"
+    },
+    {
+      "titel": "Project 2",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "assets/images/placeholder2.png",
+      "alt": "De alt tekst voor de afbeelding.",
+      "link": "portfolio.html"
+    },
+    {
+      "titel": "Project 3",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "assets/images/placeholder2.png",
+      "alt": "De alt tekst voor de afbeelding.",
+      "link": "portfolio.html"
+    },
+    {
+      "titel": "Project 4",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "assets/images/placeholder2.png",
+      "alt": "De alt tekst voor de afbeelding.",
+      "link": "portfolio.html"
+    },
+    {
+      "titel": "Project 5",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "assets/images/placeholder2.png",
+      "alt": "De alt tekst voor de afbeelding.",
+      "link": "portfolio.html"
+    },
+    {
+      "titel": "Project 6",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "assets/images/placeholder2.png",
+      "alt": "De alt tekst voor de afbeelding.",
+      "link": "portfolio.html"
+    }
+  ]
+}
