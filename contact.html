@@ -105,40 +105,39 @@
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
                   fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
                   stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-user-round preview-icon size-5"
+                  class="size-5"
                   aria-hidden="true"
                 >
-                  <circle cx="12" cy="8" r="5" />
-                  <path d="M20 21a8 8 0 0 0-16 0" />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155"
+                  />
                 </svg>
+
                 Contact
               </a>
             </li>
           </ul>
         </nav>
       </header>
-      <div class="md:grid grid-cols-3 gap-8">
-        <main class="md:col-span-2 text-center">
+      <div class="grid items-start gap-8 lg:grid-cols-3">
+        <main class="lg:col-span-2">
           <h1 class="font-futura font-bold text-4xl text-neutral-700 mb-1">
-            Let's Connect
+            Contact
           </h1>
-          <p
-            class="font-futura text-xl text-stone-600 font-medium tracking-wide mb-5"
-          >
-            Een groot plan of een kleine vraag: je bent welkom.
+          <p class="font-inter text-lg text-stone-600 tracking-wide">
+            Heb je een vraag over mijn projecten, een stagevoorstel of een idee
+            om samen te werken? Stuur me gerust een bericht.
           </p>
-          <form name="contact" method="post" data-netlify="true" class="my-8">
-            <div class="flex flex-col md:flex-row gap-2 mb-4">
-              <div class="w-full md:w-1/2">
-                <label for="naam"
+          <form name="contact" method="post" data-netlify="true" class="mt-6">
+            <div class="grid gap-4 sm:grid-cols-2 mb-5">
+              <div>
+                <label for="naam" class="mb-1"
                   >Naam
                   <span class="font-inter text-red-700" aria-hidden="true"
                     >*</span
@@ -148,13 +147,13 @@
                   type="text"
                   name="naam"
                   id="naam"
-                  class="px-1 border w-full border-gray-300 rounded-lg user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                  class="px-3 py-2 border w-full border-gray-300 rounded-lg user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                   required
                 />
               </div>
-              <div class="w-full md:w-1/2">
-                <label for="email"
-                  >E-mail
+              <div>
+                <label for="email" class="mb-1"
+                  >E-mailadres
                   <span class="text-red-700" aria-hidden="true">*</span></label
                 >
                 <input
@@ -164,47 +163,27 @@
                   aria-describedby="email-hulp"
                   required
                   autocomplete="email"
-                  class="px-1 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                  class="px-3 py-2 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                 />
-                <p id="email-hulp" class="font-inter text-sm text-neutral-700">
-                  Vul een e-mailadres in zoals naam@voorbeeld.be.
+                <p
+                  id="email-hulp"
+                  class="font-inter text-xs text-neutral-700 italic"
+                >
+                  Bijvoorbeeld: joske@vermeulen.be
                 </p>
                 <p
-                  class="font-inter mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block"
+                  class="font-inter mt-1 hidden text-xs font-semibold text-red-700 peer-user-invalid:block"
                 >
-                  Dit e-mailadres klopt niet. Vul het in zoals
-                  naam@voorbeeld.be.
+                  Dit e-mailadres klopt niet. <br />
+                  Vul het in zoals naam@voorbeeld.be
                 </p>
               </div>
-            </div>
-            <div class="flex flex-col md:flex-row gap-2 mb-2">
-              <div class="w-full md:w-1/2">
-                <label for="gsm">Gsm-nummer</label>
-                <input
-                  type="tel"
-                  name="gsm"
-                  id="gsm"
-                  aria-describedby="gsm-hulp"
-                  autocomplete="tel"
-                  class="px-1 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                  pattern="04[0-9]{8}"
-                />
-                <p id="gsm-hulp" class="font-inter text-sm text-neutral-700">
-                  Niet verplicht. Tien cijfers zonder spaties, bijvoorbeeld
-                  0412345678.
-                </p>
-                <p
-                  class="font-inter mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block"
-                >
-                  Dit nummer klopt niet. Schrijf het zonder spaties: 0412345678.
-                </p>
-              </div>
-              <div class="w-full md:w-1/2">
-                <label for="onderwerp">Onderwerp</label>
+              <div>
+                <label for="onderwerp" class="mb-1">Onderwerp</label>
                 <select
                   name="onderwerp"
                   id="onderwerp"
-                  class="px-1 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                  class="px-3 py-2 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                 >
                   <option value="" class="font-inter text-neutral-700">
                     Maak een keuze
@@ -212,43 +191,25 @@
                   <option value="Stage" class="font-inter text-neutral-700">
                     Stage
                   </option>
-                  <option value="Project" class="font-inter text-neutral-700">
-                    Project
+                  <option
+                    value="Samenwerking"
+                    class="font-inter text-neutral-700"
+                  >
+                    Samenwerking
                   </option>
-                  <option value="Vraag" class="font-inter text-neutral-700">
-                    Een vraag
+                  <option
+                    value="Vraag over een project"
+                    class="font-inter text-neutral-700"
+                  >
+                    Vraag over een project
+                  </option>
+                  <option value="Overige" class="font-inter text-neutral-700">
+                    Overige
                   </option>
                 </select>
               </div>
             </div>
-            <fieldset class="border border-gray-300 py-2 px-5 my-4">
-              <legend class="px-2 font-inter text-neutral-700">
-                Hoe wil je antwoord krijgen?
-              </legend>
-              <div class="flex items-center gap-2 mb-1">
-                <input
-                  type="radio"
-                  name="reply"
-                  id="reply_email"
-                  class="size-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                  checked
-                /><label for="reply_email" class="font-inter text-neutral-700"
-                  >per e-mail</label
-                >
-              </div>
-              <div class="flex items-center gap-2 mb-2">
-                <input
-                  type="radio"
-                  name="reply"
-                  id="reply_tel"
-                  class="size-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                />
-                <label for="reply_tel" class="font-inter text-neutral-700"
-                  >per telefoon</label
-                >
-              </div>
-            </fieldset>
-            <div class="mb-8">
+            <div class="mb-5">
               <label for="bericht"
                 >Je bericht
                 <span class="text-red-700" aria-hidden="true">*</span></label
@@ -256,7 +217,7 @@
               <textarea
                 name="bericht"
                 id="bericht"
-                class="px-1 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                class="px-3 py-2 peer border border-gray-300 user-invalid:border-red-700 w-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                 aria-describedby="bericht-hulp"
                 required
                 minlength="10"
@@ -266,7 +227,7 @@
                 Schrijf minstens tien tekens.
               </p>
               <p
-                class="font-inter mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block"
+                class="font-inter mt-1 hidden text-xs font-semibold text-red-700 peer-user-invalid:block"
               >
                 Je bericht is te kort. Schrijf minstens tien tekens.
               </p>
@@ -276,103 +237,53 @@
                 type="checkbox"
                 name="toestemming"
                 id="toestemming"
-                class="size-5 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                class="size-4 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                 required
               />
               <label for="toestemming" class="font-inter text-neutral-700"
                 >Ik ga akkoord met de
                 <a
-                  href=""
-                  class="font-inter text-neutral-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                  >privacy</a
-                >
-                overeenkomst.
-                <span class="text-red-700" aria-hidden="true">*</span></label
+                  href="privacy.html"
+                  target="_blank"
+                  class="font-inter text-neutral-700 underline hover:text-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                  >privacy overeenkomst</a
+                >. <span class="text-red-700" aria-hidden="true">*</span></label
               >
             </div>
             <div>
               <button
                 type="submit"
-                class="bg-blue-700 text-white font-bold py-2 px-4 rounded-lg hover:bg-blue-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 mb-2"
+                class="bg-neutral-700 text-white font-bold py-2 px-4 rounded-lg hover:bg-stone-300 hover:text-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 mb-2 flex gap-2 items-center"
               >
-                Verstuur
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"
+                  />
+                </svg>
+
+                Verstuur bericht
               </button>
             </div>
           </form>
         </main>
-        <aside
-          class="py-4 px-2 mt-4 border border-stone-300 bg-gray-100 rounded-lg mx-auto"
-        >
+        <aside class="lg:border-l lg:border-gray-200 lg:pl-6">
+          <h2 class="font-futura text-xl font-bold text-neutral-700">
+            Mijn regio
+          </h2>
+          <p class="mt-1 font-inter text-neutral-600">Antwerpen en omgeving</p>
           <div
             id="contact-kaart"
-            class="relative z-0 mt-4 h-80 rounded-lg"
+            class="relative z-0 mt-4 h-60 rounded-lg"
           ></div>
-          <ul class="flex flex-wrap px-2 md:flex-col gap-2 justify-center">
-            <li class="mx-auto">
-              <figure class="flex flex-col items-center text-center">
-                <img
-                  src="assets/images/placeholder2.png"
-                  width="1254"
-                  height="1254"
-                  alt="Foto van bergen"
-                  class="rounded-full size-20 drop-shadow border border-stone-300"
-                />
-                <figcaption
-                  class="text-sm font-inter text-neutral-700 tracking-wide"
-                >
-                  De Figcaption
-                </figcaption>
-              </figure>
-            </li>
-            <li class="mx-auto">
-              <figure class="flex flex-col items-center text-center">
-                <img
-                  src="assets/images/placeholder2.png"
-                  width="1254"
-                  height="1254"
-                  alt="Foto van bergen"
-                  class="rounded-full size-20 drop-shadow border border-stone-300"
-                />
-                <figcaption
-                  class="text-sm font-inter text-neutral-700 tracking-wide"
-                >
-                  De Figcaption
-                </figcaption>
-              </figure>
-            </li>
-            <li class="mx-auto">
-              <figure class="flex flex-col items-center text-center">
-                <img
-                  src="assets/images/placeholder2.png"
-                  width="1254"
-                  height="1254"
-                  alt="Foto van bergen"
-                  class="rounded-full size-20 drop-shadow border border-stone-300"
-                />
-                <figcaption
-                  class="text-sm font-inter text-neutral-700 tracking-wide"
-                >
-                  De Figcaption
-                </figcaption>
-              </figure>
-            </li>
-            <li class="mx-auto">
-              <figure class="flex flex-col items-center text-center">
-                <img
-                  src="assets/images/placeholder2.png"
-                  width="1254"
-                  height="1254"
-                  alt="Foto van bergen"
-                  class="rounded-full size-20 drop-shadow border border-stone-300"
-                />
-                <figcaption
-                  class="text-sm font-inter text-neutral-700 tracking-wide"
-                >
-                  De Figcaption
-                </figcaption>
-              </figure>
-            </li>
-          </ul>
         </aside>
       </div>
       <footer
