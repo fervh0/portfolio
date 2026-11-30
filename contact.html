@@ -10,7 +10,20 @@
     />
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <script
+      defer
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
     <script defer src="js/submenu.js"></script>
+    <script defer src="js/contact-kaart.js"></script>
   </head>
   <body>
     <div class="max-w-6xl mx-auto px-4">
@@ -290,6 +303,10 @@
         <aside
           class="py-4 px-2 mt-4 border border-stone-300 bg-gray-100 rounded-lg mx-auto"
         >
+          <div
+            id="contact-kaart"
+            class="relative z-0 mt-4 h-80 rounded-lg"
+          ></div>
           <ul class="flex flex-wrap px-2 md:flex-col gap-2 justify-center">
             <li class="mx-auto">
               <figure class="flex flex-col items-center text-center">

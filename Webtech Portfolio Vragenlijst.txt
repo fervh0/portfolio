@@ -2,6 +2,8 @@ Webtech Portfolio Vragenlijst
 
 - Sitemap.xml? -> Labo 9 verwijst naar Labo 7 hiervoor maar hier heb ik dat gemist buiten een korte vermelding. Check en vraag na of je hier iets vergeten bent.
 
+- Eigen API? -> Labo 9 verwijst naar Labo 8 (ik neem aan de extra oefening?) voor een eigen gekozen API voor op onze portfolio website.
+
 - Vraag mening over website
 	- Toon mobile view:
 		- Nav knoppen links zetten of centreren?
