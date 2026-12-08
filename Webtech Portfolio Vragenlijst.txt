@@ -1,3 +1,16 @@
+Na te kijken:
+- Teksten 350-400 woorden
+- Lighthouse checken
+- Contact pagina zien op je gsm > waar staat knop verzenden? -> Misschien geblokkeerd door netlify watermark
+
+To-do:
+- Index: Align fotos/aside rechts. Mooi loodrecht onder banner
+- Teksten in text-sm/7
+- "About me" iets anders maken? Momenteel is het nutteloos. Zelfde als home
+- Portfolio > Zet een duidelijke verwijzing naar contact ipv nutteloze info
+- Zet je socials in de aside? Github profiel link?
+---------------------
+
 Webtech Portfolio Vragenlijst
 
 - Sitemap.xml? -> Labo 9 verwijst naar Labo 7 hiervoor maar hier heb ik dat gemist buiten een korte vermelding. Check en vraag na of je hier iets vergeten bent.
@@ -25,4 +38,8 @@ Webtech Portfolio Vragenlijst
 		- <main> is opgedeeld in <nav> & <section>. Nodig? Juist?
 		- Navigatie arrows vorig/volgend project
 			- Hoe werkend maken? We werken hier niet met projectIDs, eventueel javascript schrijven, de index van je huidige pagina ophalen uit projecten.json en dan zo index+1 en index-1 voor die navigatie? Check met lector.
+
+
+
+
 		

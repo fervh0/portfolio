@@ -1,1 +1,2 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *)); /* Darkmode fix met AI gevonden, default systeeminstelling blokkeerde anders mijn darkmode/lightmode knop.  */

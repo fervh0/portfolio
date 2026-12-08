@@ -5,4 +5,16 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
 }).addTo(kaart);
 
-L.marker([51.2194, 4.4025]).addTo(kaart).openPopup();
+const logo = L.icon({
+  iconUrl: "assets/images/icon.svg",
+  iconSize: [32, 32],
+  iconAnchor: [24, 24],
+});
+
+L.marker([51.2194, 4.4025], {
+  icon: logo,
+  alt: "FVH favicon",
+  title: "Ferre Van Hees",
+})
+  .addTo(kaart)
+  .openPopup();
