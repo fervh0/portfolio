@@ -1,4 +1,4 @@
-const kaart = L.map("contact-kaart").setView([51.2194, 4.4025], 10);
+const kaart = L.map("contact-kaart").setView([51.201151, 4.452415], 10);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 14,
   attribution:
@@ -11,7 +11,7 @@ const logo = L.icon({
   iconAnchor: [24, 24],
 });
 
-L.marker([51.2194, 4.4025], {
+L.marker([51.201151, 4.452415], {
   icon: logo,
   alt: "FVH favicon",
   title: "Ferre Van Hees",
