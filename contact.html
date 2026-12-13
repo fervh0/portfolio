@@ -4,9 +4,35 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact - Ferre Van Hees</title>
+    <link
+      rel="canonical"
+      href="https://ferre-vanhees.netlify.app/contact.html"
+    />
     <meta
       name="description"
       content="Stuur Ferre Van Hees een bericht via het contactformulier voor een vraag over een project, een stagevoorstel of een samenwerking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:site_name" content="Ferre Van Hees" />
+    <meta property="og:title" content="Ferre Van Hees // Contact" />
+    <meta
+      property="og:description"
+      content="Heb je een vraag over een project, een stagevoorstel of een idee voor een samenwerking? Stuur me een bericht via het contactformulier."
+    />
+    <meta
+      property="og:url"
+      content="https://ferre-vanhees.netlify.app/contact.html"
+    />
+    <meta
+      property="og:image"
+      content="https://ferre-vanhees.netlify.app/assets/images/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Het logo van Ferre Van Hees op een witte achtergrond"
     />
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
@@ -129,6 +155,46 @@
                     WebWiz
                   </a>
                 </li>
+                <li>
+                  <a
+                    href="project-portfolio.html"
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                  >
+                    Mijn portfoliowebsite
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-3.html"
+                  >
+                    Project 3
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-4.html"
+                  >
+                    Project 4
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-5.html"
+                  >
+                    Project 5
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="block rounded-lg px-4 py-2 hover:bg-neutral-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 shadow-md dark:hover:bg-neutral-500"
+                    href="project-6.html"
+                  >
+                    Project 6
+                  </a>
+                </li>
               </ul>
             </li>
             <li
@@ -218,7 +284,13 @@
             Heb je een vraag over mijn projecten, een stagevoorstel of een idee
             om samen te werken? Stuur me gerust een bericht.
           </p>
-          <form name="contact" method="post" data-netlify="true" class="mt-6">
+          <form
+            name="contact"
+            method="post"
+            data-netlify="true"
+            class="mt-6"
+            netlify-honeypot="bot-field"
+          >
             <div class="grid gap-4 sm:grid-cols-2 mb-5">
               <div>
                 <label for="naam" class="mb-1"
@@ -345,6 +417,14 @@
                   >*</span
                 ></label
               >
+            </div>
+            <div>
+              <p class="hidden">
+                <label
+                  >(Niet invullen als je een mens bent!)
+                  <input type="text" name="bot-field"
+                /></label>
+              </p>
             </div>
             <div>
               <button

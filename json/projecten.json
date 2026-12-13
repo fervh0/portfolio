@@ -8,39 +8,39 @@
       "link": "project-netwerkbekabeling.html"
     },
     {
-      "titel": "Project 2",
-      "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/placeholder2.png",
-      "alt": "De alt tekst voor de afbeelding.",
-      "link": "portfolio.html"
+      "titel": "Mijn portfoliowebsite",
+      "samenvatting": "Een persoonlijke website met meer info over mijzelf, mijn interesses en mijn projecten.",
+      "afbeelding": "assets/images/project-portfolio.jpg",
+      "alt": "Illustratie van het portfolio van Ferre Van Hees op een monitor met oranje kabels erbij.",
+      "link": "project-portfolio.html"
     },
     {
       "titel": "Project 3",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/placeholder2.png",
-      "alt": "De alt tekst voor de afbeelding.",
-      "link": "portfolio.html"
+      "afbeelding": "assets/images/placeholder.jpg",
+      "alt": "Een gedeeltelijk opgebouwde kubus waarvan de stippellijnen de toekomstige vorm aangeven.",
+      "link": "project-3.html"
     },
     {
       "titel": "Project 4",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/placeholder2.png",
-      "alt": "De alt tekst voor de afbeelding.",
-      "link": "portfolio.html"
+      "afbeelding": "assets/images/placeholder.jpg",
+      "alt": "Een gedeeltelijk opgebouwde kubus waarvan de stippellijnen de toekomstige vorm aangeven.",
+      "link": "project-4.html"
     },
     {
       "titel": "Project 5",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/placeholder2.png",
-      "alt": "De alt tekst voor de afbeelding.",
-      "link": "portfolio.html"
+      "afbeelding": "assets/images/placeholder.jpg",
+      "alt": "Een gedeeltelijk opgebouwde kubus waarvan de stippellijnen de toekomstige vorm aangeven.",
+      "link": "project-5.html"
     },
     {
       "titel": "Project 6",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/placeholder2.png",
-      "alt": "De alt tekst voor de afbeelding.",
-      "link": "portfolio.html"
+      "afbeelding": "assets/images/placeholder.jpg",
+      "alt": "Een gedeeltelijk opgebouwde kubus waarvan de stippellijnen de toekomstige vorm aangeven.",
+      "link": "project-6.html"
     }
   ]
 }
