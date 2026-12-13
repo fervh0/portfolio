@@ -83,6 +83,12 @@
     <script defer src="js/dark-mode.js"></script>
   </head>
   <body class="dark:bg-neutral-700 dark:text-white">
+    <a
+      href="#inhoud"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-neutral-700 focus:text-white dark:focus:bg-neutral-500"
+    >
+      Ga naar de inhoud
+    </a>
     <div class="max-w-6xl mx-auto px-4">
       <header
         class="flex flex-wrap items-center justify-end sm:justify-center gap-4 py-6"
@@ -272,7 +278,7 @@
         </nav>
       </header>
       <div class="grid items-start gap-8 lg:grid-cols-3">
-        <main class="lg:col-span-2">
+        <main class="lg:col-span-2" id="inhoud">
           <h1
             class="font-futura font-bold text-4xl text-neutral-700 mb-1 dark:text-white"
           >
@@ -438,6 +444,7 @@
                   stroke-width="1.5"
                   stroke="currentColor"
                   class="size-5"
+                  aria-hidden="true"
                 >
                   <path
                     stroke-linecap="round"

@@ -86,6 +86,12 @@
     <script defer src="js/dark-mode.js"></script>
   </head>
   <body class="dark:bg-neutral-700 dark:text-white">
+    <a
+      href="#inhoud"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-neutral-700 focus:text-white dark:focus:bg-neutral-500"
+    >
+      Ga naar de inhoud
+    </a>
     <div class="max-w-6xl mx-auto px-4">
       <header
         class="flex flex-wrap items-center justify-end sm:justify-center gap-4 py-6"
@@ -274,7 +280,7 @@
         </nav>
       </header>
       <div class="lg:grid lg:grid-cols-3 lg:gap-8">
-        <main class="lg:col-span-2">
+        <main class="lg:col-span-2" id="inhoud">
           <nav class="flex">
             <a
               class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
@@ -424,10 +430,10 @@
               het resultaat.
             </p>
           </section>
-          <nav class="hidden lg:flex w-full items-center justify-between gap-4">
+          <nav class="hidden lg:flex">
             <a
-              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
-              href="project-netwerkbekabeling.html"
+              class="flex gap-2 p-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
+              href="#top"
               ><svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -440,31 +446,12 @@
                 <path
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+                  d="M11.99 7.5 8.24 3.75m0 0L4.49 7.5m3.75-3.75v16.499h11.25"
                 />
               </svg>
-              Vorig project</a
+
+              Terug naar boven</a
             >
-            <a
-              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
-              href="project-netwerkbekabeling.html"
-              >Volgend project
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke-width="1.5"
-                stroke="currentColor"
-                class="size-4"
-                aria-hidden="true"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
-                />
-              </svg>
-            </a>
           </nav>
         </main>
         <aside
@@ -538,12 +525,10 @@
             </li>
           </ul>
 
-          <nav
-            class="flex lg:hidden w-full items-center justify-between gap-4 mt-10"
-          >
+          <nav class="flex lg:hidden mt-8">
             <a
-              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
-              href="project-netwerkbekabeling.html"
+              class="flex gap-2 p-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline mb-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
+              href="#top"
               ><svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -556,31 +541,12 @@
                 <path
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+                  d="M11.99 7.5 8.24 3.75m0 0L4.49 7.5m3.75-3.75v16.499h11.25"
                 />
               </svg>
-              Vorig project</a
+
+              Terug naar boven</a
             >
-            <a
-              class="flex gap-2 items-center font-inter text-sm tracking-wide text-neutral-700 font-light hover:text-black underline py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:text-white dark:hover:text-gray-300"
-              href="project-netwerkbekabeling.html"
-              >Volgend project
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke-width="1.5"
-                stroke="currentColor"
-                class="size-4"
-                aria-hidden="true"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
-                />
-              </svg>
-            </a>
           </nav>
         </aside>
       </div>
